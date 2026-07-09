@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4ttth — Francisco V. Olpindo IV | Security &amp; Software Portfolio</title>
+<meta name="description" content="Portfolio of Francisco V. Olpindo IV (4ttth) — CTF developer, cybersecurity student, web app developer, systems administrator enthusiast, and AI development enthusiast.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%230a0e0f'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%2300ff9c' font-family='monospace'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<canvas id="matrix-canvas" aria-hidden="true"></canvas>
+<div class="scanlines" aria-hidden="true"></div>
+
+<div class="progress-bar" aria-hidden="true"><div id="progress-fill"></div></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-bracket">[</span>4ttth<span class="brand-bracket">]</span><span class="cursor">_</span>
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about"><span class="idx">01.</span> about</a>
+      <a href="#skills"><span class="idx">02.</span> skills</a>
+      <a href="#projects"><span class="idx">03.</span> projects</a>
+      <a href="#orgs"><span class="idx">04.</span> orgs</a>
+      <a href="#contact"><span class="idx">05.</span> contact</a>
+    </nav>
+    <button class="term-toggle" id="term-toggle" title="Open terminal (press /)">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+      <span>terminal</span>
+    </button>
+    <button class="nav-burger" id="nav-burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="terminal-window hero-terminal reveal">
+        <div class="term-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="term-title">francisco@4ttth: ~</span>
+        </div>
+        <div class="term-body" id="hero-typed">
+<span class="prompt">guest@portfolio</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span> whoami<span class="term-caret">▌</span>
+        </div>
+      </div>
+
+      <h1 class="hero-name reveal">
+        <span class="glitch" data-text="Francisco V. Olpindo IV">Francisco V. Olpindo IV</span>
+      </h1>
+      <p class="hero-handle reveal">a.k.a. <span class="accent">4ttth</span></p>
+
+      <div class="hero-roles reveal" aria-live="polite">
+        <span class="role-prefix">&gt;</span> <span id="role-typed"></span><span class="role-caret">|</span>
+      </div>
+
+      <p class="hero-sub reveal">
+        Holy Angel University · School of Computing · Cybersecurity Intelligence Alliance (CSIA)
+      </p>
+
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+          view_projects
+        </a>
+        <a href="https://github.com/4ttth" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.35-3.88-1.35-.52-1.34-1.28-1.69-1.28-1.69-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 015.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.77.12 3.06.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.07.78 2.15 0 1.56-.01 2.81-.01 3.19 0 .31.21.67.8.56C20.71 21.39 24 17.08 24 12c0-6.27-5.23-11.5-12-11.5z"/></svg>
+          github/4ttth
+        </a>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span></span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title reveal"><span class="tag">01</span> about<span class="rule"></span></h2>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>
+            I'm a Computer Science / Cybersecurity student at <strong>Holy Angel University</strong>, based in the
+            Philippines, building things that break, defend, and occasionally do both on purpose. I split my time
+            between designing CTF challenges and infrastructure, writing full-stack web applications, poking at
+            systems administration and IoT, and folding AI-assisted / agentic workflows into how I build software.
+          </p>
+          <p>
+            I'm an active member of the <strong>Cybersecurity Intelligence Alliance (CSIA)</strong>, a student
+            organization under HAU's School of Computing, where I've helped build CTF platforms and challenge sets
+            for on-campus and regional competitions — including the <strong>4th Regional Cybersecurity Conference
+            (CybCon), Region 3, Philippines</strong>.
+          </p>
+          <p>
+            Outside of security work, I ship web apps end-to-end (MERN, PHP), tinker with Arduino / IoT projects,
+            and build the small internal tools — bots, dashboards, registration systems — that student orgs
+            actually run on.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card"><span class="stat-num" data-count="40">0</span><span class="stat-label">public repos</span></div>
+          <div class="stat-card"><span class="stat-num" data-count="5">0</span><span class="stat-label">focus tracks</span></div>
+          <div class="stat-card"><span class="stat-num" data-count="2021">0</span><span class="stat-label">on github since</span></div>
+          <div class="stat-card"><span class="stat-num" data-count="1">0</span><span class="stat-label">school of computing</span></div>
+        </div>
+      </div>
+
+      <div class="role-cards reveal">
+        <div class="role-card"><div class="role-icon">01</div><h3>CTF Developer</h3><p>Designing challenges, infra, and write-ups for campus &amp; regional CTFs.</p></div>
+        <div class="role-card"><div class="role-icon">02</div><h3>Cybersecurity Student</h3><p>SIEM tooling, forensics, OSINT, and hands-on offensive/defensive practice.</p></div>
+        <div class="role-card"><div class="role-icon">03</div><h3>Web App Developer</h3><p>Full-stack apps across MERN, PHP, and TypeScript stacks.</p></div>
+        <div class="role-card"><div class="role-icon">04</div><h3>SysAdmin Enthusiast</h3><p>Linux, networking, IoT, and the automation that glues infra together.</p></div>
+        <div class="role-card"><div class="role-icon">05</div><h3>AI Dev Enthusiast</h3><p>Agentic coding workflows and AI-assisted tooling in the build process.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal"><span class="tag">02</span> skills<span class="rule"></span></h2>
+      <div class="skills-grid reveal">
+
+        <div class="skill-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg> Security &amp; CTF</h3>
+          <div class="tag-list">
+            <span>CTF challenge design</span><span>Web exploitation</span><span>SIEM</span><span>Digital forensics</span>
+            <span>OSINT</span><span>Webshell / red-team tooling</span><span>Linux hardening</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg> Web Development</h3>
+          <div class="tag-list">
+            <span>React</span><span>Node.js / Express</span><span>MongoDB</span><span>MERN stack</span>
+            <span>PHP</span><span>TypeScript</span><span>REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><line x1="9" y1="2" x2="9" y2="4"/><line x1="15" y1="2" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="22"/><line x1="15" y1="20" x2="15" y2="22"/></svg> Systems &amp; Infra</h3>
+          <div class="tag-list">
+            <span>Linux administration</span><span>Networking</span><span>Arduino / IoT</span>
+            <span>Automation bots</span><span>Discord.js</span><span>CI basics</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg> AI &amp; Automation</h3>
+          <div class="tag-list">
+            <span>Agentic coding workflows</span><span>Claude Code</span><span>Prompt engineering</span>
+            <span>Scripted automation</span><span>Tool-assisted dev</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Languages</h3>
+          <div class="tag-list">
+            <span>Python</span><span>JavaScript</span><span>TypeScript</span><span>PHP</span><span>C++</span><span>SQL</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title reveal"><span class="tag">03</span> projects<span class="rule"></span></h2>
+
+      <div class="filter-bar reveal" role="tablist">
+        <button class="filter-btn active" data-filter="all">all</button>
+        <button class="filter-btn" data-filter="ctf">ctf &amp; security</button>
+        <button class="filter-btn" data-filter="web">web apps</button>
+        <button class="filter-btn" data-filter="sys">systems &amp; iot</button>
+        <button class="filter-btn" data-filter="tools">bots &amp; tools</button>
+      </div>
+
+      <div class="projects-grid reveal" id="projects-grid">
+        <!-- cards injected/visible below; kept in markup for no-JS fallback -->
+
+        <article class="project-card" data-cat="ctf">
+          <div class="project-head"><span class="project-lang">Python</span><span class="project-status">active</span></div>
+          <h3>csia-gym</h3>
+          <p>A Capture-the-Flag platform built for the members of the Cybersecurity Intelligence Alliance (CSIA), a
+             student organization within Holy Angel University's School of Computing.</p>
+          <div class="project-tags"><span>CTF Infra</span><span>Python</span><span>Student Org</span></div>
+          <a href="https://github.com/4ttth/csia-gym" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="ctf">
+          <div class="project-head"><span class="project-lang">Python</span><span class="project-status">private</span></div>
+          <h3>CLCTF2026</h3>
+          <p>Challenge development and infrastructure for CLCTF 2026 — designing and standing up problems for
+             competitors to break.</p>
+          <div class="project-tags"><span>CTF</span><span>Challenge Design</span></div>
+          <a href="https://github.com/4ttth/CLCTF2026" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="ctf">
+          <div class="project-head"><span class="project-lang">Python</span><span class="project-status">ongoing</span></div>
+          <h3>ctf-knowledge</h3>
+          <p>A living compilation of CTF challenges and solutions I've encountered — write-ups, tooling notes, and
+             techniques kept for future reference.</p>
+          <div class="project-tags"><span>Write-ups</span><span>Knowledge Base</span></div>
+          <a href="https://github.com/4ttth/ctf-knowledge" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="ctf">
+          <div class="project-head"><span class="project-lang">Python</span><span class="project-status">public</span></div>
+          <h3>4ttth-webshell</h3>
+          <p>Webshell / offensive-tooling development for red-team practice and understanding post-exploitation
+             techniques in controlled environments.</p>
+          <div class="project-tags"><span>Red Team</span><span>Offensive Security</span></div>
+          <a href="https://github.com/4ttth/4ttth-webshell" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="ctf">
+          <div class="project-head"><span class="project-lang">—</span><span class="project-status">private</span></div>
+          <h3>misc-chal-1</h3>
+          <p>Miscellaneous CTF challenge development for HAU CSIA — puzzle and misc-category problems.</p>
+          <div class="project-tags"><span>CTF</span><span>Misc Category</span></div>
+          <a href="https://github.com/4ttth/misc-chal-1" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="ctf tools">
+          <div class="project-head"><span class="project-lang">—</span><span class="project-status">public</span></div>
+          <h3>AIO-SIEM</h3>
+          <p>An all-in-one SIEM (Security Information and Event Management) tool for centralizing log analysis and
+             threat visibility.</p>
+          <div class="project-tags"><span>SIEM</span><span>Blue Team</span></div>
+          <a href="https://github.com/4ttth/AIO-SIEM" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="ctf tools">
+          <div class="project-head"><span class="project-lang">—</span><span class="project-status">public</span></div>
+          <h3>SQLForensics</h3>
+          <p>Raw data and analysis work for SQL / digital forensics investigations — reconstructing activity from
+             database artifacts.</p>
+          <div class="project-tags"><span>Forensics</span><span>SQL</span></div>
+          <a href="https://github.com/4ttth/SQLForensics" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="ctf tools">
+          <div class="project-head"><span class="project-lang">Python</span><span class="project-status">wip</span></div>
+          <h3>hau-finder</h3>
+          <p>A Python tool that finds student emails on the HAU Office365 intranet — an OSINT-style reconnaissance
+             utility.</p>
+          <div class="project-tags"><span>OSINT</span><span>Recon</span></div>
+          <a href="https://github.com/4ttth/hau-finder" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="web">
+          <div class="project-head"><span class="project-lang">JavaScript</span><span class="project-status">★ 1</span></div>
+          <h3>digital-news</h3>
+          <p>A full-stack news web application built with the MERN stack (MongoDB, Express, React, Node.js).</p>
+          <div class="project-tags"><span>MERN</span><span>Full-stack</span></div>
+          <a href="https://github.com/4ttth/digital-news" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="web">
+          <div class="project-head"><span class="project-lang">JavaScript</span><span class="project-status">public</span></div>
+          <h3>OPAC-SYSTEM</h3>
+          <p>An Online Public Access Catalog system for library management — search, browse, and manage records.</p>
+          <div class="project-tags"><span>Library System</span><span>JavaScript</span></div>
+          <a href="https://github.com/4ttth/OPAC-SYSTEM" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="web">
+          <div class="project-head"><span class="project-lang">JavaScript</span><span class="project-status">public</span></div>
+          <h3>Tools4Team</h3>
+          <p>Collaborate, track, analyze, and solve — all in one platform. A team productivity and collaboration app.</p>
+          <div class="project-tags"><span>Collaboration</span><span>Productivity</span></div>
+          <a href="https://github.com/4ttth/Tools4Team" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="web">
+          <div class="project-head"><span class="project-lang">TypeScript</span><span class="project-status">private</span></div>
+          <h3>Membership-NFC</h3>
+          <p>An NFC-based membership system — tap-to-verify membership records for an organization.</p>
+          <div class="project-tags"><span>NFC</span><span>TypeScript</span></div>
+          <a href="https://github.com/4ttth/Membership-NFC" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="web">
+          <div class="project-head"><span class="project-lang">PHP</span><span class="project-status">public</span></div>
+          <h3>runForMeWeb</h3>
+          <p>Final project for Intro to Web (CYB-201) — a full web application built with PHP.</p>
+          <div class="project-tags"><span>PHP</span><span>Coursework</span></div>
+          <a href="https://github.com/4ttth/runForMeWeb" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="web">
+          <div class="project-head"><span class="project-lang">PHP</span><span class="project-status">public</span></div>
+          <h3>inventory-dweb</h3>
+          <p>A dynamic web-based inventory management system built with PHP.</p>
+          <div class="project-tags"><span>Inventory</span><span>PHP</span></div>
+          <a href="https://github.com/4ttth/inventory-dweb" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="web tools">
+          <div class="project-head"><span class="project-lang">—</span><span class="project-status">private</span></div>
+          <h3>cybcon25-registration</h3>
+          <p>Registration system built for the 4th Regional Cybersecurity Conference, Region 3, Philippines.</p>
+          <div class="project-tags"><span>Events</span><span>Registration</span></div>
+          <a href="https://github.com/4ttth/cybcon25-registration" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="sys">
+          <div class="project-head"><span class="project-lang">C++</span><span class="project-status">public</span></div>
+          <h3>6IOT-Backrest-Arduino</h3>
+          <p>An IoT smart-backrest project built on Arduino — hardware + firmware for a course IoT deliverable.</p>
+          <div class="project-tags"><span>Arduino</span><span>IoT</span></div>
+          <a href="https://github.com/4ttth/6IOT-Backrest-Arduino" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="sys">
+          <div class="project-head"><span class="project-lang">JavaScript</span><span class="project-status">public</span></div>
+          <h3>vmem</h3>
+          <p>A systems-oriented JavaScript utility project exploring memory / low-level concepts in a scripting
+             context.</p>
+          <div class="project-tags"><span>Systems</span><span>JavaScript</span></div>
+          <a href="https://github.com/4ttth/vmem" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="tools">
+          <div class="project-head"><span class="project-lang">JavaScript</span><span class="project-status">private</span></div>
+          <h3>Discord-Ticketing</h3>
+          <p>A Discord bot providing a ticketing system for community / org support workflows.</p>
+          <div class="project-tags"><span>Discord.js</span><span>Automation</span></div>
+          <a href="https://github.com/4ttth/Discord-Ticketing" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="tools">
+          <div class="project-head"><span class="project-lang">JavaScript</span><span class="project-status">private</span></div>
+          <h3>csia-bot</h3>
+          <p>The official Discord bot for the Cybersecurity Intelligence Alliance, automating org workflows.</p>
+          <div class="project-tags"><span>Discord.js</span><span>Student Org</span></div>
+          <a href="https://github.com/4ttth/csia-bot" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+        <article class="project-card" data-cat="tools">
+          <div class="project-head"><span class="project-lang">Python</span><span class="project-status">public</span></div>
+          <h3>abyss</h3>
+          <p>The Abyss Scrimmage System — tooling to organize and run scrimmage matches.</p>
+          <div class="project-tags"><span>Automation</span><span>Python</span></div>
+          <a href="https://github.com/4ttth/abyss" target="_blank" rel="noopener" class="project-link">view repo →</a>
+        </article>
+
+      </div>
+
+      <p class="more-projects reveal">
+        + 36 more repositories on
+        <a href="https://github.com/4ttth?tab=repositories" target="_blank" rel="noopener">github.com/4ttth</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ORGS -->
+  <section id="orgs" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title reveal"><span class="tag">04</span> organizations<span class="rule"></span></h2>
+      <div class="orgs-grid reveal">
+        <div class="org-card">
+          <h3>Holy Angel University</h3>
+          <p class="org-role">School of Computing — Student</p>
+          <p>Studying Computer Science / Cybersecurity, building projects across coursework and independent
+             research in security and software engineering.</p>
+        </div>
+        <div class="org-card">
+          <h3>Cybersecurity Intelligence Alliance (CSIA)</h3>
+          <p class="org-role">Student Organization, HAU School of Computing</p>
+          <p>Contributing CTF infrastructure, challenges, bots, and tooling for the organization's members and
+             events.</p>
+        </div>
+        <div class="org-card">
+          <h3>CybCon — Region 3, Philippines</h3>
+          <p class="org-role">4th Regional Cybersecurity Conference</p>
+          <p>Built the registration platform supporting the regional cybersecurity conference.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title reveal"><span class="tag">05</span> contact<span class="rule"></span></h2>
+      <div class="terminal-window contact-terminal reveal">
+        <div class="term-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="term-title">contact.sh</span>
+        </div>
+        <div class="term-body contact-body">
+<span class="prompt">4ttth</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span> cat contact.txt
+GitHub    : <a href="https://github.com/4ttth" target="_blank" rel="noopener">github.com/4ttth</a>
+Email     : <a href="mailto:you@example.com">you@example.com</a> <span class="dim">// placeholder — update me</span>
+Status    : <span class="ok">open to CTF collabs, security work &amp; web projects</span>
+<span class="prompt">4ttth</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span> <span class="term-caret">▌</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year"></span> Francisco V. Olpindo IV — built with HTML, CSS &amp; a little too much terminal nostalgia.</span>
+    <a href="#top" class="back-top">back to top ↑</a>
+  </div>
+</footer>
+
+<!-- MINI TERMINAL EASTER EGG -->
+<div class="mini-term" id="mini-term" aria-hidden="true">
+  <div class="term-bar">
+    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+    <span class="term-title">/bin/sh — press Esc to close</span>
+  </div>
+  <div class="mini-term-output" id="mini-term-output"></div>
+  <div class="mini-term-input-row">
+    <span class="prompt">guest</span><span class="colon">:</span><span class="path">~</span><span class="dollar">$</span>
+    <input id="mini-term-input" type="text" autocomplete="off" spellcheck="false" aria-label="terminal input">
+  </div>
+</div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
